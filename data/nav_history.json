@@ -3526,5 +3526,29 @@
         "isin": "LU1883839398"
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T08:08:05.813926+08:00",
+    "funds": {
+      "value_partners": {
+        "nav": 11.03,
+        "date": "2026-12-16",
+        "source": "primary",
+        "isin": "HK0000288743"
+      },
+      "jpm_asia_pacific": {
+        "nav": 112.68,
+        "date": "2026-12-17",
+        "source": "primary",
+        "isin": "LU0784639295"
+      },
+      "amundi_income": {
+        "nav": 79.38,
+        "date": "2026-12-16",
+        "source": "primary",
+        "isin": "LU1883839398"
+      }
+    }
   }
 ]
